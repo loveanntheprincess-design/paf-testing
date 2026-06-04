@@ -12,43 +12,55 @@ const services = [
     badge: '01',
     title: 'Personal and Business Loans',
     description:
-      'Accessible capital for salary earners, side hustles, and growing businesses that need practical funding support.',
-    highlights: ['Working capital', 'Short-term support', 'Tailored terms'],
+      'Affordable capital for individuals, entrepreneurs, and small businesses, with micro-financing support designed to widen access and fuel practical growth.',
+    details:
+      'The offering is built around accessible and personalized funding that helps clients respond to immediate needs while pursuing longer-term aspirations.',
+    highlights: ['Micro-financing', 'Working capital', 'Inclusive access'],
   },
   {
     badge: '02',
     title: 'Mortgage Brokerage Services',
     description:
-      'Clear guidance for home financing, refinancing, and lender comparisons so clients can move with confidence.',
-    highlights: ['First-time buyers', 'Refinancing', 'Lender matching'],
+      'Guidance for first-time buyers and refinancing clients, with transparent lender comparisons and mortgage support that makes homeownership easier to navigate.',
+    details:
+      'The process focuses on accessibility, transparency, and practical lender matching so clients can move toward homeownership with more confidence.',
+    highlights: ['First-time buyers', 'Refinancing', 'Lender access'],
   },
   {
     badge: '03',
     title: 'Fintech Solutions',
     description:
-      'Digital tools that simplify payments, lending workflows, and financial access for underserved customers.',
-    highlights: ['Payments', 'Lending platforms', 'Financial visibility'],
+      'Digital financial tools that support peer-to-peer transactions, secure payment gateways, lending workflows, insurtech needs, and stronger financial visibility.',
+    details:
+      'The service scope also covers budgeting, financial planning, and other tools that help underserved individuals and businesses manage cash flow more effectively.',
+    highlights: ['P2P payments', 'Payment gateways', 'Insurtech support'],
   },
   {
     badge: '04',
     title: 'Debt Factoring Services',
     description:
-      'Cash-flow support that helps businesses unlock funds tied up in invoices and purchase orders.',
-    highlights: ['Invoice funding', 'PO financing', 'Cash-flow relief'],
+      'Debt factoring and purchase order financing that help entrepreneurs unlock cash flow, manage obligations more strategically, and keep operations moving.',
+    details:
+      'It is designed for small and emerging businesses that need affordable capital and stronger working-capital support to stay responsive and deliver consistently.',
+    highlights: ['Debt factoring', 'PO financing', 'Cash-flow support'],
   },
   {
     badge: '05',
     title: 'Credit Repair and Rating Services',
     description:
-      'Support for improving credit health, strengthening financial readiness, and opening the door to larger opportunities.',
-    highlights: ['Credit guidance', 'Profile rebuilding', 'Borrowing readiness'],
+      'Credit repair and credit-building support that helps clients strengthen their history, improve readiness for future borrowing, and qualify for larger financial opportunities.',
+    details:
+      'Beyond short-term finance, the goal is to help individuals and small business owners build a stronger foundation for more extensive financial access over time.',
+    highlights: ['Credit repair', 'Credit building', 'Borrowing readiness'],
   },
   {
     badge: '06',
     title: 'Escrow Services',
     description:
-      'Neutral transaction oversight for rentals, property deals, farming purchases, and other high-value agreements.',
-    highlights: ['Secure transfers', 'Third-party protection', 'Trusted process'],
+      'Escrow services for rentals, real estate, farming acquisitions, and other major purchases, with neutral third-party protection until all agreed terms are met.',
+    details:
+      'This structure provides peace of mind for both buyers and sellers by helping ensure that transaction conditions are satisfied before funds are released.',
+    highlights: ['House rentals', 'Property purchases', 'Third-party protection'],
   },
 ]
 
@@ -80,22 +92,17 @@ function HomePage() {
           <Reveal className="feature__content" direction="left">
             <article className="feature-panel">
               <SectionTitle
-                eyebrow="Press Archer Franklin Creditors"
+                eyebrow="Personal lending"
                 title="Need a Quick Loan"
-                description="At Press Archer Franklin, we provide tailored financial solutions for students, working professionals, and individuals who need timely support."
+                description="Tailored financial support for students, working professionals, and individuals who need timely access to funding."
               />
               <p className="feature__text">
-                We offer small loans designed to help people manage temporary
-                financial challenges, respond to urgent needs, and move on new
-                opportunities with less friction.
-              </p>
-              <p className="feature__text">
-                With flexible and accessible loan options, we aim to provide a
-                seamless borrowing experience that gives individuals the financial
-                resources they need to pursue their aspirations.
+                Small, accessible loans help clients manage urgent expenses,
+                short-term pressure, and near-term opportunities with greater
+                confidence.
               </p>
               <a className="button button--primary" href="#calculator">
-                APPLY NOW
+                Apply Now
               </a>
             </article>
           </Reveal>
@@ -120,20 +127,15 @@ function HomePage() {
               <SectionTitle
                 eyebrow="Business finance"
                 title="Fuel Your Business Ambitions with Press Archer Franklin"
-                description="Press Archer Franklin supports small businesses and entrepreneurs with funding options that help them stay agile and grow sustainably."
+                description="Funding solutions that help small businesses and entrepreneurs stay responsive, deliver confidently, and grow with structure."
               />
               <p className="feature__text">
-                We support small and upcoming businesses with affordable business
-                loans, purchase order financing, and debt factoring that address
-                practical cash-flow needs.
-              </p>
-              <p className="feature__text">
-                The goal is to keep funds accessible at competitive rates while
-                making Press Archer Franklin a reliable financial partner for
-                entrepreneurs and growing enterprises.
+                Business loans, purchase order financing, and debt factoring are
+                positioned to solve cash-flow gaps without losing sight of longer-term
+                growth.
               </p>
               <a className="button button--primary" href="#services">
-                APPLY NOW
+                Apply Now
               </a>
             </article>
           </Reveal>
@@ -157,7 +159,7 @@ function HomePage() {
             <SectionTitle
               eyebrow="Our Services"
               title="Let Us Help You"
-              description="The same service offering as the current website, reorganized into cleaner and easier-to-scan cards."
+              description="Press Archer Franklin supports students, professionals, homeowners, entrepreneurs, and growing businesses with lending, mortgage guidance, fintech tools, debt factoring, credit-building, and secure escrow services."
               align="center"
             />
           </Reveal>
@@ -181,7 +183,7 @@ function HomePage() {
             <SectionTitle
               eyebrow="Loan calculator"
               title="Estimate repayments before you apply"
-              description="A cleaner version of the current annualised loan calculator with validation and clearer output states."
+              description="Review estimated repayments, total interest, and total cost before moving forward with an application."
               light
             />
           </Reveal>

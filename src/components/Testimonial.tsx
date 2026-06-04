@@ -14,8 +14,8 @@ export function Testimonial({ quote, name, company }: TestimonialProps) {
         <Reveal direction="up">
           <SectionTitle
             eyebrow="Client story"
-            title="A business owner perspective"
-            description="The current website testimonial, preserved and cleaned up slightly for readability."
+            title="Support that helps businesses move forward"
+            description="A client perspective on what timely financial support can unlock for a growing business."
             align="center"
           />
         </Reveal>
@@ -28,6 +28,7 @@ export function Testimonial({ quote, name, company }: TestimonialProps) {
               alt="Customer testimonial portrait"
             />
             <div className="testimonial-copy">
+              <p className="testimonial-label">Shaidah Phillemon, Shai Cooks</p>
               <p className="testimonial-quote">"{quote}"</p>
               <div className="testimonial-person">
                 <strong>{name}</strong>

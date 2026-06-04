@@ -1,5 +1,6 @@
 import { Link } from '@tanstack/react-router'
 import { useState } from 'react'
+import { useUiStore } from '../stores/uiStore'
 
 type HeaderLink = {
   label: string
@@ -8,16 +9,21 @@ type HeaderLink = {
 }
 
 type HeaderProps = {
-  authLink: HeaderLink
   applyLink: HeaderLink
   homeLink: Omit<HeaderLink, 'label'>
   links: HeaderLink[]
 }
 
-export function Header({ authLink, applyLink, homeLink, links }: HeaderProps) {
+export function Header({ applyLink, homeLink, links }: HeaderProps) {
   const [isOpen, setIsOpen] = useState(false)
+  const openLogin = useUiStore((state) => state.openLogin)
 
   const handleNavigate = () => setIsOpen(false)
+
+  const handleAuthClick = () => {
+    setIsOpen(false)
+    openLogin()
+  }
 
   return (
     <header className="site-header">
@@ -59,11 +65,11 @@ export function Header({ authLink, applyLink, homeLink, links }: HeaderProps) {
               ))}
             </ul>
           </nav>
-          <Link
+
+          <button
+            type="button"
             className="site-nav__auth"
-            to={authLink.to}
-            hash={authLink.hash}
-            onClick={handleNavigate}
+            onClick={handleAuthClick}
           >
             <span className="site-nav__auth-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" role="presentation">
@@ -71,7 +77,7 @@ export function Header({ authLink, applyLink, homeLink, links }: HeaderProps) {
               </svg>
             </span>
             <span className="site-nav__auth-copy">
-              <span className="site-nav__auth-label">{authLink.label}</span>
+              <span className="site-nav__auth-label">Sign In / Sign Up</span>
               <span className="site-nav__auth-subtitle">Client portal</span>
             </span>
             <span className="site-nav__auth-arrow" aria-hidden="true">
@@ -79,7 +85,8 @@ export function Header({ authLink, applyLink, homeLink, links }: HeaderProps) {
                 <path d="M13.5 5.5 20 12l-6.5 6.5-1.4-1.4 4.1-4.1H4v-2h12.2l-4.1-4.1 1.4-1.4Z" />
               </svg>
             </span>
-          </Link>
+          </button>
+
           <Link
             className="button button--primary site-nav__cta"
             to={applyLink.to}

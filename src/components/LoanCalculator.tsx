@@ -86,9 +86,10 @@ export function LoanCalculator() {
   return (
     <div className="calculator-card">
       <form className="loan-form" onSubmit={handleSubmit} noValidate>
-        <label className="field">
+        <label className="field" htmlFor="loan-amount">
           <span>Amount (BWP)</span>
           <input
+            id="loan-amount"
             type="number"
             min="0"
             step="0.01"
@@ -98,9 +99,10 @@ export function LoanCalculator() {
           />
         </label>
 
-        <label className="field">
+        <label className="field" htmlFor="loan-interest-rate">
           <span>Interest Rate (%)</span>
           <input
+            id="loan-interest-rate"
             type="number"
             min="0"
             step="0.01"
@@ -110,9 +112,10 @@ export function LoanCalculator() {
           />
         </label>
 
-        <label className="field">
+        <label className="field" htmlFor="loan-period-months">
           <span>Period in Months</span>
           <input
+            id="loan-period-months"
             type="number"
             min="1"
             step="1"

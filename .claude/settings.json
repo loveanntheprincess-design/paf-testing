@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(winget --version)",
+      "PowerShell(choco --version 2>$null)",
+      "PowerShell(scoop --version 2>$null)",
+      "PowerShell(winget install GnuWin32.UnZip --accept-package-agreements --accept-source-agreements)",
+      "PowerShell(\\(Get-Command unzip -ErrorAction SilentlyContinue\\).Source; if \\(-not \\(Get-Command unzip -ErrorAction SilentlyContinue\\)\\) { $gnuPath = \"C:\\\\Program Files \\(x86\\)\\\\GnuWin32\\\\bin\"; if \\(Test-Path $gnuPath\\) { Write-Output \"Found at: $gnuPath\"; Write-Output \"Adding to PATH...\"; [Environment]::SetEnvironmentVariable\\(\"PATH\", $env:PATH + \";$gnuPath\", \"User\"\\); $env:PATH += \";$gnuPath\"; \\(Get-Command unzip\\).Source } })",
+      "Bash(node .claude/skills/impeccable/scripts/context.mjs)",
+      "Bash(node \"c:\\\\Users\\\\matihan\\\\Music\\\\GitHub\\\\PAF\\\\.claude\\\\skills\\\\impeccable\\\\scripts\\\\detect-csp.mjs\")",
+      "Bash(node .claude/skills/impeccable/scripts/context-signals.mjs)",
+      "Bash(node .claude/skills/impeccable/scripts/detect.mjs --json src/App.css src/App.tsx src/components/AboutSection.tsx src/components/AuthPage.tsx src/components/Footer.tsx src/components/Hero.tsx src/components/LegalModal.tsx src/components/LoanCalculator.tsx src/components/ServiceCard.tsx src/components/Testimonial.tsx src/index.css src/styles/theme.css)"
+    ]
+  }
+}

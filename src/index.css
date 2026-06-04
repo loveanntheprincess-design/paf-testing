@@ -2,12 +2,47 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
 }
 
 body {
   margin: 0;
   min-width: 320px;
   background: var(--surface);
+  overflow-x: hidden;
+}
+
+body::-webkit-scrollbar,
+.scrollable-view::-webkit-scrollbar {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
+body::-webkit-scrollbar-track,
+.scrollable-view::-webkit-scrollbar-track {
+  border-radius: 999px;
+  background: var(--scrollbar-track);
+}
+
+body::-webkit-scrollbar-thumb,
+.scrollable-view::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--scrollbar-thumb-strong), var(--scrollbar-thumb));
+}
+
+body::-webkit-scrollbar-thumb {
+  border: 3px solid rgba(255, 255, 255, 0.92);
+}
+
+.scrollable-view {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+.scrollable-view::-webkit-scrollbar-thumb {
+  border: 3px solid var(--scrollbar-thumb-border-light);
 }
 
 *,
@@ -17,7 +52,7 @@ body {
 }
 
 #root {
-  min-height: 100vh;
+  min-height: 100svh;
 }
 
 a,

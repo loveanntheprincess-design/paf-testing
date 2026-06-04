@@ -9,6 +9,9 @@ type UiStore = {
   legalView: LegalView | null
   openLegalModal: (view: LegalView) => void
   closeLegalModal: () => void
+  isLoginOpen: boolean
+  openLogin: () => void
+  closeLogin: () => void
 }
 
 export const useUiStore = create<UiStore>()((set) => ({
@@ -17,4 +20,7 @@ export const useUiStore = create<UiStore>()((set) => ({
   legalView: null,
   openLegalModal: (legalView) => set({ legalView }),
   closeLegalModal: () => set({ legalView: null }),
+  isLoginOpen: false,
+  openLogin: () => set({ isLoginOpen: true }),
+  closeLogin: () => set({ isLoginOpen: false }),
 }))

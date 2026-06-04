@@ -13,11 +13,11 @@ export function Hero() {
           <div className="hero-copy-stack">
             <Reveal direction="left">
               <div className="hero-panel">
-                <p className="hero-kicker">Press Archer Franklin Creditors</p>
-                <h1>Your Number One financial Creditors</h1>
+                <p className="hero-kicker">Press Archer Franklin Co.</p>
+                <h1>Financial support for everyday needs and business growth</h1>
                 <p className="hero-summary">
-                  Let us be at the top of your list for financial assistance through
-                  our wide array of services.
+                  Practical lending and financial services for individuals,
+                  workers, entrepreneurs, and growing businesses in Botswana.
                 </p>
                 <div className="hero-actions">
                   <a className="button button--secondary hero-button" href="#about">
@@ -28,29 +28,12 @@ export function Hero() {
                   </a>
                 </div>
                 <div className="hero-trust">
-                  <span>Personal and business support</span>
-                  <span>Started in 2022</span>
-                  <span>Botswana-based financial assistance</span>
+                  <span>Personal lending</span>
+                  <span>Business finance</span>
+                  <span>Based in Gaborone</span>
                 </div>
               </div>
             </Reveal>
-
-            <div className="hero-copy-support">
-              <Reveal delay={120} direction="up">
-                <article className="hero-summary-card">
-                  <h2>Clearer presentation for a growing financial services brand</h2>
-                  <ul className="hero-summary-card__list">
-                    <li>Quick loans for individuals, students, and workers</li>
-                    <li>Business finance including purchase order support and factoring</li>
-                    <li>Mortgage, escrow, credit, and fintech services in one place</li>
-                  </ul>
-                  <div className="hero-summary-card__meta">
-                    <span>Vision: Africa by 2028</span>
-                    <span>Key CTA: Apply Now</span>
-                  </div>
-                </article>
-              </Reveal>
-            </div>
           </div>
         </div>
 

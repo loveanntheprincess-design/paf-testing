@@ -11,6 +11,7 @@ import { AuthPage } from './components/AuthPage'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { LegalModal } from './components/LegalModal'
+import { LoginModal } from './components/LoginModal'
 import { PolicyPage } from './components/PolicyPage'
 import { useUiStore } from './stores/uiStore'
 
@@ -28,12 +29,6 @@ const siteFooterLinks = [
   { label: 'Login/Signup', to: '/auth', hash: 'auth-portal' },
 ]
 
-const siteAuthLink = {
-  label: 'Sign In / Sign Up',
-  to: '/auth',
-  hash: 'auth-portal',
-}
-
 const siteApplyLink = {
   label: 'Apply Now',
   to: '/',
@@ -44,6 +39,7 @@ function RootRouteComponent() {
   const legalView = useUiStore((state) => state.legalView)
   const closeLegalModal = useUiStore((state) => state.closeLegalModal)
   const openLegalModal = useUiStore((state) => state.openLegalModal)
+  const isLoginOpen = useUiStore((state) => state.isLoginOpen)
 
   return (
     <div className="min-h-screen">
@@ -55,6 +51,7 @@ function RootRouteComponent() {
           onClose={closeLegalModal}
         />
       ) : null}
+      {isLoginOpen ? <LoginModal /> : null}
     </div>
   )
 }
@@ -63,7 +60,6 @@ function HomeRouteComponent() {
   return (
     <>
       <Header
-        authLink={siteAuthLink}
         applyLink={siteApplyLink}
         homeLink={{ to: '/', hash: 'home' }}
         links={siteNavigationLinks}
@@ -78,7 +74,6 @@ function AuthRouteComponent() {
   return (
     <>
       <Header
-        authLink={siteAuthLink}
         applyLink={siteApplyLink}
         homeLink={{ to: '/', hash: 'home' }}
         links={siteNavigationLinks}
@@ -92,7 +87,6 @@ function PolicyRouteComponent() {
   return (
     <>
       <Header
-        authLink={siteAuthLink}
         applyLink={siteApplyLink}
         homeLink={{ to: '/', hash: 'home' }}
         links={siteNavigationLinks}

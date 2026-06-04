@@ -90,7 +90,7 @@ export function LegalModal({ view, onClose, onChangeView }: LegalModalProps) {
             </ul>
           </aside>
 
-          <div className="legal-modal__content">
+          <div className="legal-modal__content scrollable-view">
             <article className="legal-modal__card">
               <p className="legal-modal__card-eyebrow">Press Archer Franklin Co.</p>
               <h3>{legalDocument.statementTitle}</h3>

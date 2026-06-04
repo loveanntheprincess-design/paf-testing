@@ -2,6 +2,7 @@ type ServiceCardProps = {
   badge: string
   title: string
   description: string
+  details: string
   highlights: string[]
 }
 
@@ -9,6 +10,7 @@ export function ServiceCard({
   badge,
   title,
   description,
+  details,
   highlights,
 }: ServiceCardProps) {
   return (
@@ -17,7 +19,10 @@ export function ServiceCard({
         <span className="service-card__badge">{badge}</span>
         <h3>{title}</h3>
       </div>
-      <p>{description}</p>
+      <div className="service-card__copy">
+        <p>{description}</p>
+        <p>{details}</p>
+      </div>
       <div className="service-card__chips">
         {highlights.map((highlight) => (
           <span key={highlight} className="chip">
@@ -26,7 +31,7 @@ export function ServiceCard({
         ))}
       </div>
       <a className="service-card__link" href="#footer">
-        Read More
+        Contact Us
       </a>
     </article>
   )

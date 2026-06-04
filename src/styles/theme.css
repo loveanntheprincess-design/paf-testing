@@ -1,11 +1,11 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
 
 :root {
   color: #111111;
   background: #ffffff;
 
-  --font-body: 'Manrope', 'Segoe UI', sans-serif;
-  --font-heading: 'Manrope', 'Segoe UI', sans-serif;
+  --font-body: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  --font-heading: 'IBM Plex Sans', 'Segoe UI', sans-serif;
 
   --surface: #ffffff;
   --surface-soft: #f4f8fb;
@@ -56,10 +56,10 @@
 
   --copy-soft: #5a6c80;
   --copy-muted: #46586d;
-  --copy-subtle: #70839a;
+  --copy-subtle: #5a6d82;
   --copy-quote: #22384d;
   --copy-chip: #27435b;
-  --copy-person: #65788f;
+  --copy-person: #566779;
   --copy-light: rgba(236, 245, 255, 0.86);
   --copy-light-strong: #f4fbff;
   --copy-light-soft: rgba(255, 255, 255, 0.68);
@@ -81,9 +81,14 @@
   --accent-ring-strong: rgba(44, 198, 217, 0.42);
   --accent-shadow: rgba(44, 198, 217, 0.18);
   --accent-shadow-soft: rgba(44, 198, 217, 0.08);
+  --scrollbar-track: rgba(17, 32, 50, 0.08);
+  --scrollbar-thumb: rgba(44, 198, 217, 0.62);
+  --scrollbar-thumb-strong: rgba(44, 198, 217, 0.84);
+  --scrollbar-thumb-border-light: rgba(255, 255, 255, 0.92);
+  --scrollbar-thumb-border-dark: rgba(7, 18, 29, 0.92);
 
   font-family: var(--font-body);
-  font-size: 16px;
+  font-size: 15.5px;
   line-height: 1.65;
   font-weight: 400;
   font-synthesis: none;
@@ -94,6 +99,6 @@
 
 @media (max-width: 720px) {
   :root {
-    font-size: 15px;
+    font-size: 14.5px;
   }
 }

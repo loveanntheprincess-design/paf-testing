@@ -48,11 +48,11 @@ export function AboutSection({ commitments }: AboutSectionProps) {
           <Reveal delay={200} direction="up">
             <article className="about-panel about-panel--highlight">
               <p className="about-panel__label">Since 2022</p>
-              <h3>Built to support both immediate financial needs and future ambition</h3>
+              <h3>Built to support both urgent financial needs and long-term ambition</h3>
               <p>
                 From micro-loans to fintech services and secure transaction support,
-                this review build keeps the original business meaning while improving
-                readability and structure.
+                the business is positioned to serve both immediate requirements and
+                longer-term growth.
               </p>
             </article>
           </Reveal>
